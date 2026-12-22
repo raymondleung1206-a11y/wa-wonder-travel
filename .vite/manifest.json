@@ -1,6 +1,6 @@
 {
-  "_catalogue-CL1YmBII.js": {
-    "file": "assets/catalogue-CL1YmBII.js",
+  "_catalogue-rx4ZA2hG.js": {
+    "file": "assets/catalogue-rx4ZA2hG.js",
     "name": "catalogue",
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
@@ -19,29 +19,29 @@
     "name": "rolldown-runtime"
   },
   "app/china-study/study-tours.tsx": {
-    "file": "assets/study-tours-WcsLgHYa.js",
+    "file": "assets/study-tours-D_B9esra.js",
     "name": "study-tours",
     "src": "app/china-study/study-tours.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_catalogue-CL1YmBII.js",
+      "_catalogue-rx4ZA2hG.js",
       "_framework-CXnKph_e.js"
     ]
   },
   "app/page.tsx": {
-    "file": "assets/page-Ct8UqLEz.js",
+    "file": "assets/page-C9zDc22u.js",
     "name": "page",
     "src": "app/page.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-S-ySWqyJ.js",
-      "_catalogue-CL1YmBII.js",
+      "_catalogue-rx4ZA2hG.js",
       "_framework-CXnKph_e.js"
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "assets/layout-segment-context-CeBTon5q.js",
+    "file": "assets/layout-segment-context-CmjdYDfi.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -52,7 +52,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "assets/index--et0Iwnu.js",
+    "file": "assets/index-CnHpbW7o.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
