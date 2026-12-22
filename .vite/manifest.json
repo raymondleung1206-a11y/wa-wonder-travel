@@ -30,7 +30,7 @@
     ]
   },
   "app/page.tsx": {
-    "file": "assets/page-CuUtNHnf.js",
+    "file": "assets/page-Ct8UqLEz.js",
     "name": "page",
     "src": "app/page.tsx",
     "isDynamicEntry": true,
@@ -41,7 +41,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "assets/layout-segment-context-BxWeaPUP.js",
+    "file": "assets/layout-segment-context-CeBTon5q.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -52,7 +52,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "assets/index-DYPZ-kuV.js",
+    "file": "assets/index--et0Iwnu.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
